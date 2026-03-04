@@ -1,0 +1,48 @@
+[2026-03-03 23:47:13] --------------- NETOPIA IPN (REST) ---------------
+[2026-03-03 23:47:13] RAW: {"order":{"orderID":"137_1772581602"},"payment":{"amount":151,"binding":{"expireMonth":0,"expireYear":0},"code":"00","currency":"RON","data":{"AuthCode":"6lfD","RRN":"nOHnshJbb4Ph"},"instrument":{"country":0},"message":"Approved","ntpID":"2680332","status":3}}
+[2026-03-03 23:47:13] PLATA CONFIRMATA: Comanda #137 | ntpID=2680332 | PAID (In asteptare confirmare)
+[2026-03-03 23:47:15] Email confirmare trimis #137
+[2026-03-03 23:52:43] --------------- NETOPIA IPN (REST) ---------------
+[2026-03-03 23:52:43] RAW: {"order":{"orderID":"138_1772581936"},"payment":{"amount":107,"binding":{"expireMonth":0,"expireYear":0},"code":"00","currency":"RON","data":{"AuthCode":"r0Ds","RRN":"H2Vn7rOBe29U"},"instrument":{"country":0},"message":"Approved","ntpID":"2680333","status":3}}
+[2026-03-03 23:52:43] PLATA CONFIRMATA: Comanda #138 | ntpID=2680333 | PAID (In asteptare confirmare)
+[2026-03-03 23:52:47] Email confirmare trimis #138
+[2026-03-03 23:55:51] --------------- NETOPIA IPN (REST) ---------------
+[2026-03-03 23:55:51] RAW: {"order":{"orderID":"140_1772582123"},"payment":{"amount":115,"binding":{"expireMonth":0,"expireYear":0},"code":"00","currency":"RON","data":{"AuthCode":"PUfG","RRN":"udCrg-nLyoDa"},"instrument":{"country":0},"message":"Approved","ntpID":"2680334","status":3}}
+[2026-03-03 23:55:51] PLATA CONFIRMATA: Comanda #140 | ntpID=2680334 | PAID (In asteptare confirmare)
+[2026-03-03 23:55:54] Email confirmare trimis #140
+[2026-03-04 00:19:40] --------------- NETOPIA IPN (REST) ---------------
+[2026-03-04 00:19:40] RAW: {"order":{"orderID":"141_1772583553"},"payment":{"amount":115,"binding":{"expireMonth":0,"expireYear":0},"code":"00","currency":"RON","data":{"AuthCode":"q7WG","RRN":"pGI1Sa9Qmdf7"},"instrument":{"country":0},"message":"Approved","ntpID":"2680343","status":3}}
+[2026-03-04 00:19:40] PLATA CONFIRMATA: Comanda #141 | ntpID=2680343 | PAID (In asteptare confirmare)
+[2026-03-04 00:19:44] Email confirmare trimis #141
+[2026-03-04 14:30:08] --------------- NETOPIA IPN (REST) ---------------
+[2026-03-04 14:30:08] RAW: {"order":{"orderID":"142_1772634582"},"payment":{"amount":107,"binding":{"expireMonth":0,"expireYear":0},"code":"00","currency":"RON","data":{"AuthCode":"iqhB","RRN":"Ox0Xfl49Qwzw"},"instrument":{"country":0},"message":"Approved","ntpID":"2680901","status":3}}
+[2026-03-04 14:30:08] PLATA CONFIRMATA: Comanda #142 | ntpID=2680901 | PAID (In asteptare confirmare)
+[2026-03-04 14:30:13] Email confirmare trimis #142
+[2026-03-04 14:40:43] --------------- NETOPIA IPN (REST) ---------------
+[2026-03-04 14:40:43] RAW: {"order":{"orderID":"143_1772635187"},"payment":{"amount":107,"binding":{"expireMonth":0,"expireYear":0},"code":"00","currency":"RON","data":{"AuthCode":"Do0x","RRN":"dLulbHQHbCw3"},"instrument":{"country":0},"message":"Approved","ntpID":"2680910","status":3}}
+[2026-03-04 14:40:43] PLATA CONFIRMATA: Comanda #143 | ntpID=2680910 | PAID (In asteptare confirmare)
+[2026-03-04 14:40:46] Email confirmare trimis #143
+[2026-03-04 15:09:31] --------------- NETOPIA IPN (REST) ---------------
+[2026-03-04 15:09:31] RAW: {"order":{"orderID":"144_1772636947"},"payment":{"amount":143,"binding":{"expireMonth":0,"expireYear":0},"code":"00","currency":"RON","data":{"AuthCode":"Mlbk","RRN":"uzTqFuR2Bts3"},"instrument":{"country":0},"message":"Approved","ntpID":"2680936","status":3}}
+[2026-03-04 15:09:31] PLATA CONFIRMATA: Comanda #144 | ntpID=2680936 | PAID (In asteptare confirmare)
+[2026-03-04 15:09:34] Email confirmare trimis #144
+[2026-03-04 16:27:42] --------------- NETOPIA IPN (REST) ---------------
+[2026-03-04 16:27:42] RAW: {"order":{"orderID":"145_1772641633"},"payment":{"amount":115,"binding":{"expireMonth":0,"expireYear":0},"code":"00","currency":"RON","data":{"AuthCode":"ZTgV","RRN":"w4VQEEPKTRZE"},"instrument":{"country":0},"message":"Approved","ntpID":"2681034","status":3}}
+[2026-03-04 16:27:42] PLATA CONFIRMATA: Comanda #145 | ntpID=2681034 | PAID (In asteptare confirmare)
+[2026-03-04 16:27:44] Email confirmare trimis #145
+[2026-03-04 16:55:15] --------------- NETOPIA IPN (REST) ---------------
+[2026-03-04 16:55:15] RAW: {"order":{"orderID":"146_1772643284"},"payment":{"amount":77,"binding":{"expireMonth":0,"expireYear":0},"code":"00","currency":"RON","data":{"AuthCode":"i19s","RRN":"3To7LI55ZQJC"},"instrument":{"country":0},"message":"Approved","ntpID":"2681055","status":3}}
+[2026-03-04 16:55:15] PLATA CONFIRMATA: Comanda #146 | ntpID=2681055 | PAID (In asteptare confirmare)
+[2026-03-04 16:55:18] Email confirmare trimis #146
+[2026-03-04 17:31:50] --------------- NETOPIA IPN (REST) ---------------
+[2026-03-04 17:31:50] RAW: {"order":{"orderID":"150_1772645487"},"payment":{"amount":107,"binding":{"expireMonth":0,"expireYear":0},"code":"00","currency":"RON","data":{"AuthCode":"xNlM","RRN":"mstsQsFumcaH"},"instrument":{"country":0},"message":"Approved","ntpID":"2681084","status":3}}
+[2026-03-04 17:31:50] PLATA CONFIRMATA: Comanda #150 | ntpID=2681084 | PAID (In asteptare confirmare)
+[2026-03-04 17:31:53] Email confirmare trimis #150
+[2026-03-04 17:33:12] --------------- NETOPIA IPN (REST) ---------------
+[2026-03-04 17:33:12] RAW: {"order":{"orderID":"151_1772645571"},"payment":{"amount":115,"binding":{"expireMonth":0,"expireYear":0},"code":"00","currency":"RON","data":{"AuthCode":"ZrvI","RRN":"Xcu3-w0UKcHz"},"instrument":{"country":0},"message":"Approved","ntpID":"2681085","status":3}}
+[2026-03-04 17:33:12] PLATA CONFIRMATA: Comanda #151 | ntpID=2681085 | PAID (In asteptare confirmare)
+[2026-03-04 17:33:15] Email confirmare trimis #151
+[2026-03-04 17:39:13] --------------- NETOPIA IPN (REST) ---------------
+[2026-03-04 17:39:13] RAW: {"order":{"orderID":"152_1772645932"},"payment":{"amount":115,"binding":{"expireMonth":0,"expireYear":0},"code":"00","currency":"RON","data":{"AuthCode":"fjqy","RRN":"uB1QyXeuKmJh"},"instrument":{"country":0},"message":"Approved","ntpID":"2681086","status":3}}
+[2026-03-04 17:39:13] PLATA CONFIRMATA: Comanda #152 | ntpID=2681086 | PAID (In asteptare confirmare)
+[2026-03-04 17:39:16] Email confirmare trimis #152

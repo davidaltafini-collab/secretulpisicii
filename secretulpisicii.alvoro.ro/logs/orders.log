@@ -1,0 +1,308 @@
+[2026-03-02 18:48:49] [INFO] Comanda #121 salvata | cash | 115 RON
+[2026-03-02 18:48:49] [INFO] Background ramburs #121
+[2026-03-02 18:48:49] [EMAIL_ADMIN_FAIL] Class "PHPMailer\PHPMailer\PHPMailer" not found
+[2026-03-02 18:48:49] [INFO] Email Admin #121
+[2026-03-02 18:48:49] [EMAIL_CLIENT_FAIL] Class "PHPMailer\PHPMailer\PHPMailer" not found
+[2026-03-02 18:48:49] [INFO] Email Client #121
+[2026-03-02 18:48:49] [Auto] Verificare automatizari #121 (ramburs_create)...
+[2026-03-02 18:48:49] [Auto] Master switch: OPRIT.
+[2026-03-02 18:48:49] [INFO] Procesare completa #121
+[2026-03-02 18:49:18] [INFO] Comanda #122 salvata | cash | 115 RON
+[2026-03-02 18:49:18] [INFO] Background ramburs #122
+[2026-03-02 18:49:20] [INFO] Email Admin #122
+[2026-03-02 18:49:21] [INFO] Email Client #122
+[2026-03-02 18:49:21] [Auto] Verificare automatizari #122 (ramburs_create)...
+[2026-03-02 18:49:21] [Auto] Master switch: OPRIT.
+[2026-03-02 18:49:21] [INFO] Procesare completa #122
+[2026-03-02 20:04:31] [Ecolet] Comanda #122 | Tip: CURIER | Serviciu: dpd_standard (contract: 4) | locker_details: NULL
+[2026-03-02 20:09:31] [INFO] Comanda #123 salvata | cash | 115 RON | locker_details=N/A
+[2026-03-02 20:09:31] [INFO] Background ramburs #123
+[2026-03-02 20:09:33] [INFO] Email Admin #123
+[2026-03-02 20:09:34] [INFO] Email Client #123
+[2026-03-02 20:09:34] [Auto] Verificare automatizari #123 (ramburs_create)...
+[2026-03-02 20:09:34] [Auto] Master switch: OPRIT.
+[2026-03-02 20:09:34] [INFO] Procesare completa #123
+[2026-03-02 20:09:40] [Ecolet] Comanda #123 | Tip: CURIER | Serviciu: dpd_standard (contract: 4) | locker_details: NULL
+[2026-03-02 20:11:26] [INFO] Comanda #124 salvata | cash | 115 RON | locker_details=SAMEDAY|easybox Huedin 7|undefined
+[2026-03-02 20:11:26] [INFO] Background ramburs #124
+[2026-03-02 20:11:28] [INFO] Email Admin #124
+[2026-03-02 20:11:29] [INFO] Email Client #124
+[2026-03-02 20:11:29] [Auto] Verificare automatizari #124 (ramburs_create)...
+[2026-03-02 20:11:29] [Auto] Master switch: OPRIT.
+[2026-03-02 20:11:29] [INFO] Procesare completa #124
+[2026-03-02 20:11:36] [Ecolet] Comanda #124 | Tip: CURIER | Serviciu: dpd_standard (contract: 4) | locker_details: SAMEDAY|easybox Huedin 7|undefined
+[2026-03-02 20:11:36] [Ecolet] ✅ AWB Draft creat! ID: 3782199 | Comanda #124
+[2026-03-03 23:04:57] [INFO] Comanda #125 salvata | cash | 115 RON | locker_details=N/A
+[2026-03-03 23:04:57] [INFO] Background ramburs #125
+[2026-03-03 23:05:00] [INFO] Email Admin #125
+[2026-03-03 23:05:02] [INFO] Email Client #125
+[2026-03-03 23:05:02] [Auto] Verificare automatizari #125 (ramburs_create)...
+[2026-03-03 23:05:02] [Auto] Master switch: OPRIT.
+[2026-03-03 23:05:02] [INFO] Procesare completa #125
+[2026-03-03 23:05:38] [Ecolet] Comanda #125 | Tip: CURIER | Serviciu: dpd_standard (contract: 4) | locker_details: NULL
+[2026-03-03 23:05:38] [Ecolet] ✅ AWB Draft creat! ID: 3785464 | Comanda #125
+[2026-03-03 23:12:39] [INFO] Comanda #126 salvata | card | 115 RON | locker_details=N/A
+[2026-03-03 23:12:39] [Netopia REST] Initiere plata comanda #126...
+[2026-03-03 23:12:39] NETOPIA RAW RESPONSE: {"code":"401","message":"Unauthorized"}
+[2026-03-03 23:12:39] [ERROR] Netopia Init esec #126: Raspuns invalid Netopia: {"code":"401","message":"Unauthorized"}
+[2026-03-03 23:13:13] [INFO] Comanda #127 salvata | card | 115 RON | locker_details=N/A
+[2026-03-03 23:13:13] [Netopia REST] Initiere plata comanda #127...
+[2026-03-03 23:13:14] NETOPIA RAW RESPONSE: {"code":"401","message":"Unauthorized"}
+[2026-03-03 23:13:14] [ERROR] Netopia Init esec #127: Raspuns invalid Netopia: {"code":"401","message":"Unauthorized"}
+[2026-03-03 23:22:40] [INFO] Comanda #128 salvata | card | 115 RON | locker_details=N/A
+[2026-03-03 23:22:40] [Netopia REST] Initiere plata comanda #128...
+[2026-03-03 23:22:41] NETOPIA RAW RESPONSE: {"code":"50","message":"Order already processed"}
+[2026-03-03 23:22:41] [ERROR] Netopia Init esec #128: Raspuns invalid Netopia: {"code":"50","message":"Order already processed"}
+[2026-03-03 23:23:03] [INFO] Comanda #129 salvata | card | 115 RON | locker_details=N/A
+[2026-03-03 23:23:03] [Netopia REST] Initiere plata comanda #129...
+[2026-03-03 23:23:04] NETOPIA RAW RESPONSE: {"code":"50","message":"Order already processed"}
+[2026-03-03 23:23:04] [ERROR] Netopia Init esec #129: Raspuns invalid Netopia: {"code":"50","message":"Order already processed"}
+[2026-03-03 23:26:46] [INFO] Comanda #130 salvata | cash | 115 RON | locker_details=N/A
+[2026-03-03 23:26:46] [INFO] Background ramburs #130
+[2026-03-03 23:26:47] [INFO] Email Admin #130
+[2026-03-03 23:26:48] [INFO] Email Client #130
+[2026-03-03 23:26:48] [Auto] Verificare automatizari #130 (ramburs_create)...
+[2026-03-03 23:26:48] [Auto] Master switch: OPRIT.
+[2026-03-03 23:26:48] [INFO] Procesare completa #130
+[2026-03-03 23:27:07] [INFO] Comanda #131 salvata | card | 115 RON | locker_details=N/A
+[2026-03-03 23:27:07] [Netopia REST] Initiere plata comanda #131...
+[2026-03-03 23:27:08] NETOPIA RAW RESPONSE: {"customerAction":{},"error":{"code":"101","message":"Redirect user to payment page"},"payment":{"amount":115,"binding":{"expireMonth":0,"expireYear":0},"currency":"RON","instrument":{"country":0},"ntpID":"2680325","operationDate":"2026-03-03T23:27:08","options":{"bonus":0,"installments":0},"paymentURL":"https://secure-sandbox.netopia-payments.com/ui/card?p=Bvx9Iud2-86vHfa-GQsXx53","status":1}}
+[2026-03-03 23:27:08] [Netopia REST] Success! URL: https://secure-sandbox.netopia-payments.com/ui/card?p=Bvx9Iud2-86vHfa-GQsXx53
+[2026-03-03 23:27:08] [INFO] [Netopia] paymentUrl obtinut #131
+[2026-03-03 23:27:44] [INFO] Comanda #132 salvata | card | 115 RON | locker_details=N/A
+[2026-03-03 23:27:44] [Netopia REST] Initiere plata comanda #132...
+[2026-03-03 23:27:45] NETOPIA RAW RESPONSE: {"customerAction":{},"error":{"code":"101","message":"Redirect user to payment page"},"payment":{"amount":115,"binding":{"expireMonth":0,"expireYear":0},"currency":"RON","instrument":{"country":0},"ntpID":"2680326","operationDate":"2026-03-03T23:27:45","options":{"bonus":0,"installments":0},"paymentURL":"https://secure-sandbox.netopia-payments.com/ui/card?p=Bvx9J553-5eHLd4-GQsXy19","status":1}}
+[2026-03-03 23:27:45] [Netopia REST] Success! URL: https://secure-sandbox.netopia-payments.com/ui/card?p=Bvx9J553-5eHLd4-GQsXy19
+[2026-03-03 23:27:45] [INFO] [Netopia] paymentUrl obtinut #132
+[2026-03-03 23:28:30] [INFO] Comanda #133 salvata | card | 115 RON | locker_details=N/A
+[2026-03-03 23:28:30] [Netopia REST] Initiere plata comanda #133...
+[2026-03-03 23:28:31] NETOPIA RAW RESPONSE: {"customerAction":{},"error":{"code":"101","message":"Redirect user to payment page"},"payment":{"amount":115,"binding":{"expireMonth":0,"expireYear":0},"currency":"RON","instrument":{"country":0},"ntpID":"2680327","operationDate":"2026-03-03T23:28:31","options":{"bonus":0,"installments":0},"paymentURL":"https://secure-sandbox.netopia-payments.com/ui/card?p=Bvx9KP58-eRTTc8-GQsXz09","status":1}}
+[2026-03-03 23:28:31] [Netopia REST] Success! URL: https://secure-sandbox.netopia-payments.com/ui/card?p=Bvx9KP58-eRTTc8-GQsXz09
+[2026-03-03 23:28:31] [INFO] [Netopia] paymentUrl obtinut #133
+[2026-03-03 23:35:38] [INFO] Comanda #134 salvata | card | 115 RON | locker_details=N/A
+[2026-03-03 23:35:38] [Netopia REST] Initiere plata comanda #134...
+[2026-03-03 23:35:39] NETOPIA RAW RESPONSE: {"customerAction":{},"error":{"code":"101","message":"Redirect user to payment page"},"payment":{"amount":115,"binding":{"expireMonth":0,"expireYear":0},"currency":"RON","instrument":{"country":0},"ntpID":"2680328","operationDate":"2026-03-03T23:35:39","options":{"bonus":0,"installments":0},"paymentURL":"https://secure-sandbox.netopia-payments.com/ui/card?p=Bvx9RJ24-c1EJee-GQsYAdd","status":1}}
+[2026-03-03 23:35:39] [Netopia REST] Success! URL: https://secure-sandbox.netopia-payments.com/ui/card?p=Bvx9RJ24-c1EJee-GQsYAdd
+[2026-03-03 23:35:39] [INFO] [Netopia] paymentUrl obtinut #134
+[2026-03-03 23:37:41] [INFO] Comanda #135 salvata | card | 115 RON | locker_details=N/A
+[2026-03-03 23:37:41] [Netopia REST] Initiere plata comanda #135...
+[2026-03-03 23:37:50] NETOPIA RAW RESPONSE: {"customerAction":{},"error":{"code":"101","message":"Redirect user to payment page"},"payment":{"amount":115,"binding":{"expireMonth":0,"expireYear":0},"currency":"RON","instrument":{"country":0},"ntpID":"2680329","operationDate":"2026-03-03T23:37:49","options":{"bonus":0,"installments":0},"paymentURL":"https://secure-sandbox.netopia-payments.com/ui/card?p=Bvx9TPa9-c1EJ75-GQsYB7a","status":1}}
+[2026-03-03 23:37:50] [Netopia REST] Success! URL: https://secure-sandbox.netopia-payments.com/ui/card?p=Bvx9TPa9-c1EJ75-GQsYB7a
+[2026-03-03 23:37:50] [INFO] [Netopia] paymentUrl obtinut #135
+[2026-03-03 23:39:26] [INFO] Comanda #136 salvata | card | 115 RON | locker_details=N/A
+[2026-03-03 23:39:26] [Netopia REST] Initiere plata comanda #136...
+[2026-03-03 23:39:28] NETOPIA RAW RESPONSE: {"customerAction":{},"error":{"code":"101","message":"Redirect user to payment page"},"payment":{"amount":115,"binding":{"expireMonth":0,"expireYear":0},"currency":"RON","instrument":{"country":0},"ntpID":"2680330","operationDate":"2026-03-03T23:39:28","options":{"bonus":0,"installments":0},"paymentURL":"https://secure-sandbox.netopia-payments.com/ui/card?p=Bvx9Uq61-86vHe0-GQsYC4a","status":1}}
+[2026-03-03 23:39:28] [Netopia REST] Success! URL: https://secure-sandbox.netopia-payments.com/ui/card?p=Bvx9Uq61-86vHe0-GQsYC4a
+[2026-03-03 23:39:28] [INFO] [Netopia] paymentUrl obtinut #136
+[2026-03-03 23:46:42] [INFO] Comanda #137 salvata | card | 151 RON | locker_details=N/A
+[2026-03-03 23:46:42] [Netopia REST] Initiere plata comanda #137...
+[2026-03-03 23:46:44] NETOPIA RAW RESPONSE: {"customerAction":{},"error":{"code":"101","message":"Redirect user to payment page"},"payment":{"amount":151,"binding":{"expireMonth":0,"expireYear":0},"currency":"RON","instrument":{"country":0},"ntpID":"2680332","operationDate":"2026-03-03T23:46:44","options":{"bonus":0,"installments":0},"paymentURL":"https://secure-sandbox.netopia-payments.com/ui/card?p=Bvx91s4d-R2Uz16-GQsYE8c","status":1}}
+[2026-03-03 23:46:44] [Netopia REST] Success! URL: https://secure-sandbox.netopia-payments.com/ui/card?p=Bvx91s4d-R2Uz16-GQsYE8c
+[2026-03-03 23:46:44] [INFO] [Netopia] paymentUrl obtinut #137
+[2026-03-03 23:47:15] [Auto] Verificare automatizari #137 (netopia_confirm)...
+[2026-03-03 23:47:15] [Auto] Master switch: OPRIT.
+[2026-03-03 23:48:21] [Ecolet] Comanda #137 | Tip: CURIER | Serviciu: dpd_standard (contract: 4) | locker_details: NULL
+[2026-03-03 23:48:22] [Ecolet] ✅ AWB Draft creat! ID: 3785467 | Comanda #137
+[2026-03-03 23:52:16] [INFO] Comanda #138 salvata | card | 107 RON | locker_details=SAMEDAY|easybox Cartier Verde|undefined
+[2026-03-03 23:52:16] [Netopia REST] Initiere plata comanda #138...
+[2026-03-03 23:52:18] NETOPIA RAW RESPONSE: {"customerAction":{},"error":{"code":"101","message":"Redirect user to payment page"},"payment":{"amount":107,"binding":{"expireMonth":0,"expireYear":0},"currency":"RON","instrument":{"country":0},"ntpID":"2680333","operationDate":"2026-03-03T23:52:18","options":{"bonus":0,"installments":0},"paymentURL":"https://secure-sandbox.netopia-payments.com/ui/card?p=Bvx97Qfa-86vHf8-GQsYF25","status":1}}
+[2026-03-03 23:52:18] [Netopia REST] Success! URL: https://secure-sandbox.netopia-payments.com/ui/card?p=Bvx97Qfa-86vHf8-GQsYF25
+[2026-03-03 23:52:18] [INFO] [Netopia] paymentUrl obtinut #138
+[2026-03-03 23:52:45] [Ecolet] Comanda #138 | Tip: LOCKER | Serviciu: sameday_locker (contract: 4) | locker_details: SAMEDAY|easybox Cartier Verde|undefined
+[2026-03-03 23:52:45] [Ecolet] ✅ AWB Draft creat! ID: 3785468 | Comanda #138
+[2026-03-03 23:52:47] [Auto] Verificare automatizari #138 (netopia_confirm)...
+[2026-03-03 23:52:47] [Auto] Master switch: OPRIT.
+[2026-03-03 23:54:59] [INFO] Comanda #139 salvata | cash | 115 RON | locker_details=N/A
+[2026-03-03 23:54:59] [INFO] Background ramburs #139
+[2026-03-03 23:55:01] [INFO] Email Admin #139
+[2026-03-03 23:55:03] [INFO] Email Client #139
+[2026-03-03 23:55:03] [Auto] Verificare automatizari #139 (ramburs_create)...
+[2026-03-03 23:55:03] [Auto] Master switch: OPRIT.
+[2026-03-03 23:55:03] [INFO] Procesare completa #139
+[2026-03-03 23:55:23] [INFO] Comanda #140 salvata | card | 115 RON | locker_details=N/A
+[2026-03-03 23:55:23] [Netopia REST] Initiere plata comanda #140...
+[2026-03-03 23:55:25] NETOPIA RAW RESPONSE: {"customerAction":{},"error":{"code":"101","message":"Redirect user to payment page"},"payment":{"amount":115,"binding":{"expireMonth":0,"expireYear":0},"currency":"RON","instrument":{"country":0},"ntpID":"2680334","operationDate":"2026-03-03T23:55:25","options":{"bonus":0,"installments":0},"paymentURL":"https://secure-sandbox.netopia-payments.com/ui/card?p=Bvx9aRfb-5enqe3-Fauvmef","status":1}}
+[2026-03-03 23:55:25] [Netopia REST] Success! URL: https://secure-sandbox.netopia-payments.com/ui/card?p=Bvx9aRfb-5enqe3-Fauvmef
+[2026-03-03 23:55:25] [INFO] [Netopia] paymentUrl obtinut #140
+[2026-03-03 23:55:54] [Auto] Verificare automatizari #140 (netopia_confirm)...
+[2026-03-03 23:55:54] [Auto] Master switch: OPRIT.
+[2026-03-04 00:19:13] [INFO] Comanda #141 salvata | card | 115 RON | locker_details=N/A
+[2026-03-04 00:19:13] [Netopia REST] Initiere plata comanda #141...
+[2026-03-04 00:19:14] NETOPIA RAW RESPONSE: {"customerAction":{},"error":{"code":"101","message":"Redirect user to payment page"},"payment":{"amount":115,"binding":{"expireMonth":0,"expireYear":0},"currency":"RON","instrument":{"country":0},"ntpID":"2680343","operationDate":"2026-03-04T00:19:14","options":{"bonus":0,"installments":0},"paymentURL":"https://secure-sandbox.netopia-payments.com/ui/card?p=Bvx9xUa2-R2eodf-Fauvvf7","status":1}}
+[2026-03-04 00:19:14] [Netopia REST] Success! URL: https://secure-sandbox.netopia-payments.com/ui/card?p=Bvx9xUa2-R2eodf-Fauvvf7
+[2026-03-04 00:19:14] [INFO] [Netopia] paymentUrl obtinut #141
+[2026-03-04 00:19:44] [Auto] Verificare automatizari #141 (netopia_confirm)...
+[2026-03-04 00:19:44] [Auto] Master=ON | Oblio=true | Ecolet=true
+[2026-03-04 00:19:44] [Auto] Generare factura Oblio #141...
+[2026-03-04 00:19:45] [Auto] Oblio SUCCESS: Factura emisa cu succes! Link: https://www.oblio.eu/utils/show_file/?ic=1293017&id=220539740&it=3d21b00cb5681fef1b75f359b76fbd92&preload=1
+[2026-03-04 00:19:45] [Auto] Creare shipment Ecolet #141...
+[2026-03-04 00:19:45] [Ecolet] Comanda #141 | Tip: CURIER | Serviciu: dpd_standard (contract: 4) | locker_details: NULL
+[2026-03-04 00:19:45] [Ecolet] ✅ AWB Draft creat! ID: 3785469 | Comanda #141
+[2026-03-04 00:19:45] [Auto] Ecolet SUCCESS: Draft creat cu succes! ID: 3785469 (serviciu: dpd_standard)
+[2026-03-04 00:19:45] [Auto] Automatizare completa #141.
+[2026-03-04 14:29:42] [INFO] Comanda #142 salvata | card | 107 RON | locker_details=SAMEDAY|easybox Strand Izvorul Oltului 9|undefined
+[2026-03-04 14:29:42] [Netopia REST] Initiere plata comanda #142...
+[2026-03-04 14:29:44] NETOPIA RAW RESPONSE: {"customerAction":{},"error":{"code":"101","message":"Redirect user to payment page"},"payment":{"amount":107,"binding":{"expireMonth":0,"expireYear":0},"currency":"RON","instrument":{"country":0},"ntpID":"2680901","operationDate":"2026-03-04T14:29:44","options":{"bonus":0,"installments":0},"paymentURL":"https://secure-sandbox.netopia-payments.com/ui/card?p=BvxnOY49-R2eoa9-FavEv70","status":1}}
+[2026-03-04 14:29:44] [Netopia REST] Success! URL: https://secure-sandbox.netopia-payments.com/ui/card?p=BvxnOY49-R2eoa9-FavEv70
+[2026-03-04 14:29:44] [INFO] [Netopia] paymentUrl obtinut #142
+[2026-03-04 14:30:13] [Auto] Verificare automatizari #142 (netopia_confirm)...
+[2026-03-04 14:30:13] [Auto] Master=ON | Oblio=true | Ecolet=true
+[2026-03-04 14:30:13] [Auto] Generare factura Oblio #142...
+[2026-03-04 14:30:14] [Auto] Oblio SUCCESS: Factura emisa cu succes! Link: https://www.oblio.eu/utils/show_file/?ic=1293017&id=220676270&it=31838de14a32a498485e160189f86a87&preload=1
+[2026-03-04 14:30:14] [Auto] Creare shipment Ecolet #142...
+[2026-03-04 14:30:14] [Ecolet] Comanda #142 | Tip: LOCKER | Serviciu: sameday_locker (contract: 4) | locker_details: SAMEDAY|easybox Strand Izvorul Oltului 9|undefined
+[2026-03-04 14:30:14] [Ecolet] ✅ AWB Draft creat! ID: 3788060 | Comanda #142
+[2026-03-04 14:30:14] [Auto] Ecolet SUCCESS: Draft creat cu succes! ID: 3788060 (serviciu: sameday_locker)
+[2026-03-04 14:30:14] [Auto] Automatizare completa #142.
+[2026-03-04 14:39:47] [INFO] Comanda #143 salvata | card | 107 RON | locker_details=SAMEDAY|easybox Strand Izvorul Oltului 9|undefined
+[2026-03-04 14:39:47] [Netopia REST] Initiere plata comanda #143...
+[2026-03-04 14:39:49] NETOPIA RAW RESPONSE: {"customerAction":{},"error":{"code":"101","message":"Redirect user to payment page"},"payment":{"amount":107,"binding":{"expireMonth":0,"expireYear":0},"currency":"RON","instrument":{"country":0},"ntpID":"2680910","operationDate":"2026-03-04T14:39:49","options":{"bonus":0,"installments":0},"paymentURL":"https://secure-sandbox.netopia-payments.com/ui/card?p=BvxnYJef-c1Xyb1-FavFE46","status":1}}
+[2026-03-04 14:39:49] [Netopia REST] Success! URL: https://secure-sandbox.netopia-payments.com/ui/card?p=BvxnYJef-c1Xyb1-FavFE46
+[2026-03-04 14:39:49] [INFO] [Netopia] paymentUrl obtinut #143
+[2026-03-04 14:40:46] [Auto] Verificare automatizari #143 (netopia_confirm)...
+[2026-03-04 14:40:46] [Auto] Master=ON | Oblio=true | Ecolet=true
+[2026-03-04 14:40:46] [Auto] Generare factura Oblio #143...
+[2026-03-04 14:40:47] [Auto] Oblio SUCCESS: Factura emisa cu succes! Link: https://www.oblio.eu/utils/show_file/?ic=1293017&id=220678826&it=52326fe03c62bc3b334c6042be5042f9&preload=1
+[2026-03-04 14:40:47] [Auto] Creare shipment Ecolet #143...
+[2026-03-04 14:40:47] [Ecolet] Comanda #143 | Tip: LOCKER | Serviciu: sameday_locker (contract: 4) | locker_details: SAMEDAY|easybox Strand Izvorul Oltului 9|undefined
+[2026-03-04 14:40:47] [Ecolet] ✅ AWB Draft creat! ID: 3788079 | Comanda #143
+[2026-03-04 14:40:47] [Auto] Ecolet SUCCESS: Draft creat cu succes! ID: 3788079 (serviciu: sameday_locker)
+[2026-03-04 14:40:47] [Auto] Automatizare completa #143.
+[2026-03-04 15:09:07] [INFO] Comanda #144 salvata | card | 143 RON | locker_details=SAMEDAY|Strada Izvorul Oltului, Nr. 5|Strada Izvorul Oltului, Nr. 5
+[2026-03-04 15:09:07] [Netopia REST] Initiere plata comanda #144...
+[2026-03-04 15:09:09] NETOPIA RAW RESPONSE: {"customerAction":{},"error":{"code":"101","message":"Redirect user to payment page"},"payment":{"amount":143,"binding":{"expireMonth":0,"expireYear":0},"currency":"RON","instrument":{"country":0},"ntpID":"2680936","operationDate":"2026-03-04T15:09:09","options":{"bonus":0,"installments":0},"paymentURL":"https://secure-sandbox.netopia-payments.com/ui/card?p=Bvxnq71c-c1Xy3f-FavFXfd","status":1}}
+[2026-03-04 15:09:09] [Netopia REST] Success! URL: https://secure-sandbox.netopia-payments.com/ui/card?p=Bvxnq71c-c1Xy3f-FavFXfd
+[2026-03-04 15:09:09] [INFO] [Netopia] paymentUrl obtinut #144
+[2026-03-04 15:09:34] [Auto] Verificare automatizari #144 (netopia_confirm)...
+[2026-03-04 15:09:34] [Auto] Master=ON | Oblio=true | Ecolet=true
+[2026-03-04 15:09:34] [Auto] Generare factura Oblio #144...
+[2026-03-04 15:09:35] [Auto] Oblio SUCCESS: Factura emisa cu succes! Link: https://www.oblio.eu/utils/show_file/?ic=1293017&id=220685444&it=76afaa932e6488c0ade54861a93e7fc6&preload=1
+[2026-03-04 15:09:35] [Auto] Creare shipment Ecolet #144...
+[2026-03-04 15:09:35] [Ecolet] Comanda #144 | Tip: LOCKER | Serviciu: sameday_locker (contract: 4) | locker_details: SAMEDAY|Strada Izvorul Oltului, Nr. 5|Strada Izvorul Oltului, Nr. 5
+[2026-03-04 15:09:35] [Ecolet] ✅ AWB Draft creat! ID: 3788119 | Comanda #144
+[2026-03-04 15:09:35] [Auto] Ecolet SUCCESS: Draft creat cu succes! ID: 3788119 (serviciu: sameday_locker)
+[2026-03-04 15:09:35] [Auto] Automatizare completa #144.
+[2026-03-04 16:27:13] [INFO] Comanda #145 salvata | card | 115 RON | locker_details=N/A
+[2026-03-04 16:27:13] [Netopia REST] Initiere plata comanda #145...
+[2026-03-04 16:27:14] NETOPIA RAW RESPONSE: {"customerAction":{},"error":{"code":"101","message":"Redirect user to payment page"},"payment":{"amount":115,"binding":{"expireMonth":0,"expireYear":0},"currency":"RON","instrument":{"country":0},"ntpID":"2681034","operationDate":"2026-03-04T16:27:14","options":{"bonus":0,"installments":0},"paymentURL":"https://secure-sandbox.netopia-payments.com/ui/card?p=BvxpEGa9-R2eo75-FavHEab","status":1}}
+[2026-03-04 16:27:14] [Netopia REST] Success! URL: https://secure-sandbox.netopia-payments.com/ui/card?p=BvxpEGa9-R2eo75-FavHEab
+[2026-03-04 16:27:14] [INFO] [Netopia] paymentUrl obtinut #145
+[2026-03-04 16:27:44] [Auto] Verificare automatizari #145 (netopia_confirm)...
+[2026-03-04 16:27:44] [Auto] Master=ON | Oblio=true | Ecolet=true
+[2026-03-04 16:27:44] [Auto] Generare factura Oblio #145...
+[2026-03-04 16:27:46] [Auto] Oblio SUCCESS: Factura emisa cu succes! Link: https://www.oblio.eu/utils/show_file/?ic=1293017&id=220699214&it=ee0dbb11effabb41c6896374a6b0b692&preload=1
+[2026-03-04 16:27:46] [Auto] Creare shipment Ecolet #145...
+[2026-03-04 16:27:46] [Ecolet] Comanda #145 | Tip: CURIER | Serviciu: dpd_standard (contract: 4) | locker_details: NULL
+[2026-03-04 16:27:46] [Ecolet] ✅ AWB Draft creat! ID: 3788192 | Comanda #145
+[2026-03-04 16:27:46] [Auto] Ecolet SUCCESS: Draft creat cu succes! ID: 3788192 (serviciu: dpd_standard)
+[2026-03-04 16:27:46] [Auto] Automatizare completa #145.
+[2026-03-04 16:54:44] [INFO] Comanda #146 salvata | card | 77 RON | locker_details=N/A
+[2026-03-04 16:54:44] [Netopia REST] Initiere plata comanda #146...
+[2026-03-04 16:54:46] NETOPIA RAW RESPONSE: {"customerAction":{},"error":{"code":"101","message":"Redirect user to payment page"},"payment":{"amount":77,"binding":{"expireMonth":0,"expireYear":0},"currency":"RON","instrument":{"country":0},"ntpID":"2681055","operationDate":"2026-03-04T16:54:46","options":{"bonus":0,"installments":0},"paymentURL":"https://secure-sandbox.netopia-payments.com/ui/card?p=Bvxp4k9d-Qhnj02-FavHSf4","status":1}}
+[2026-03-04 16:54:46] [Netopia REST] Success! URL: https://secure-sandbox.netopia-payments.com/ui/card?p=Bvxp4k9d-Qhnj02-FavHSf4
+[2026-03-04 16:54:46] [INFO] [Netopia] paymentUrl obtinut #146
+[2026-03-04 16:55:18] [Auto] Verificare automatizari #146 (netopia_confirm)...
+[2026-03-04 16:55:18] [Auto] Master=ON | Oblio=true | Ecolet=true
+[2026-03-04 16:55:18] [Auto] Generare factura Oblio #146...
+[2026-03-04 16:55:19] [Auto] Oblio SUCCESS: Factura emisa cu succes! Link: https://www.oblio.eu/utils/show_file/?ic=1293017&id=220703258&it=e10d9247843edf1034d56c68b55f759c&preload=1
+[2026-03-04 16:55:19] [Auto] Creare shipment Ecolet #146...
+[2026-03-04 16:55:19] [Ecolet] Comanda #146 | Tip: CURIER | Serviciu: dpd_standard (contract: 4) | locker_details: NULL
+[2026-03-04 16:55:19] [Ecolet] ✅ AWB Draft creat! ID: 3788220 | Comanda #146
+[2026-03-04 16:55:19] [Auto] Ecolet SUCCESS: Draft creat cu succes! ID: 3788220 (serviciu: dpd_standard)
+[2026-03-04 16:55:19] [Auto] Automatizare completa #146.
+[2026-03-04 17:20:14] [INFO] Comanda #147 salvata | cash | 151 RON | locker_details=N/A
+[2026-03-04 17:20:14] [INFO] Background ramburs #147
+[2026-03-04 17:20:16] [INFO] Email Admin #147
+[2026-03-04 17:20:17] [INFO] Email Client #147
+[2026-03-04 17:20:17] [Auto] Verificare automatizari #147 (ramburs_create)...
+[2026-03-04 17:20:17] [Auto] Master=ON | Oblio=true | Ecolet=true
+[2026-03-04 17:20:17] [Auto] Generare factura Oblio #147...
+[2026-03-04 17:20:18] [Auto] Oblio SUCCESS: Factura emisa cu succes! Link: https://www.oblio.eu/utils/show_file/?ic=1293017&id=220708067&it=bf6713dbc736f77aecb1027bdd3bdba0&preload=1
+[2026-03-04 17:20:18] [Auto] Creare shipment Ecolet #147...
+[2026-03-04 17:20:18] [Ecolet] Comanda #147 | Tip: CURIER | Serviciu: dpd_standard (contract: 4) | locker_details: NULL
+[2026-03-04 17:20:18] [Ecolet] ✅ AWB Draft creat! ID: 3788243 | Comanda #147
+[2026-03-04 17:20:18] [Auto] Ecolet SUCCESS: Draft creat cu succes! ID: 3788243 (serviciu: dpd_standard)
+[2026-03-04 17:20:18] [Auto] Automatizare completa #147.
+[2026-03-04 17:20:18] [INFO] Procesare completa #147
+[2026-03-04 17:23:35] [INFO] Comanda #148 salvata | cash | 151 RON | locker_details=N/A
+[2026-03-04 17:23:35] [INFO] Background ramburs #148
+[2026-03-04 17:23:36] [INFO] Email Admin #148
+[2026-03-04 17:23:38] [INFO] Email Client #148
+[2026-03-04 17:23:38] [Auto] Verificare automatizari #148 (ramburs_create)...
+[2026-03-04 17:23:38] [Auto] Master=ON | Oblio=true | Ecolet=true
+[2026-03-04 17:23:38] [Auto] Generare factura Oblio #148...
+[2026-03-04 17:23:39] [Auto] Oblio SUCCESS: Factura emisa cu succes! Link: https://www.oblio.eu/utils/show_file/?ic=1293017&id=220708679&it=90a65d6bd63da4d7c2b8f2b0dfdf648f&preload=1
+[2026-03-04 17:23:39] [Auto] Creare shipment Ecolet #148...
+[2026-03-04 17:23:39] [Ecolet] Comanda #148 | Tip: CURIER | Serviciu: dpd_standard (contract: 4) | locker_details: NULL
+[2026-03-04 17:23:39] [Ecolet] ✅ AWB Draft creat! ID: 3788246 | Comanda #148
+[2026-03-04 17:23:39] [Auto] Ecolet SUCCESS: Draft creat cu succes! ID: 3788246 (serviciu: dpd_standard)
+[2026-03-04 17:23:39] [Auto] Automatizare completa #148.
+[2026-03-04 17:23:39] [INFO] Procesare completa #148
+[2026-03-04 17:30:29] [INFO] Comanda #149 salvata | cash | 115 RON | locker_details=N/A
+[2026-03-04 17:30:29] [INFO] Background ramburs #149
+[2026-03-04 17:30:31] [INFO] Email Admin #149
+[2026-03-04 17:30:32] [INFO] Email Client #149
+[2026-03-04 17:30:32] [Auto] Verificare automatizari #149 (ramburs_create)...
+[2026-03-04 17:30:32] [Auto] Master=ON | Oblio=true | Ecolet=true
+[2026-03-04 17:30:32] [Auto] Generare factura Oblio #149...
+[2026-03-04 17:30:34] [Auto] Oblio SUCCESS: Factura emisa cu succes! Link: https://www.oblio.eu/utils/show_file/?ic=1293017&id=220709852&it=7669b3b796580604334ecc2d2e36c2cf&preload=1
+[2026-03-04 17:30:34] [Auto] Creare shipment Ecolet #149...
+[2026-03-04 17:30:34] [Ecolet] Comanda #149 | Tip: CURIER | Serviciu: dpd_standard (contract: 4) | locker_details: NULL
+[2026-03-04 17:30:34] [Ecolet] ✅ AWB Draft creat! ID: 3788255 | Comanda #149
+[2026-03-04 17:30:34] [Auto] Ecolet SUCCESS: Draft creat cu succes! ID: 3788255 (serviciu: dpd_standard)
+[2026-03-04 17:30:34] [Auto] Automatizare completa #149.
+[2026-03-04 17:30:34] [INFO] Procesare completa #149
+[2026-03-04 17:31:27] [INFO] Comanda #150 salvata | card | 107 RON | locker_details=SAMEDAY|Str. Huedin, Nr. 19|Str. Huedin, Nr. 19
+[2026-03-04 17:31:27] [Netopia REST] Initiere plata comanda #150...
+[2026-03-04 17:31:29] NETOPIA RAW RESPONSE: {"customerAction":{},"error":{"code":"101","message":"Redirect user to payment page"},"payment":{"amount":107,"binding":{"expireMonth":0,"expireYear":0},"currency":"RON","instrument":{"country":0},"ntpID":"2681084","operationDate":"2026-03-04T17:31:29","options":{"bonus":0,"installments":0},"paymentURL":"https://secure-sandbox.netopia-payments.com/ui/card?p=BvxqER9b-c1Xy8c-FavHsd4","status":1}}
+[2026-03-04 17:31:29] [Netopia REST] Success! URL: https://secure-sandbox.netopia-payments.com/ui/card?p=BvxqER9b-c1Xy8c-FavHsd4
+[2026-03-04 17:31:29] [INFO] [Netopia] paymentUrl obtinut #150
+[2026-03-04 17:31:53] [Auto] Verificare automatizari #150 (netopia_confirm)...
+[2026-03-04 17:31:53] [Auto] Master=ON | Oblio=true | Ecolet=true
+[2026-03-04 17:31:53] [Auto] Generare factura Oblio #150...
+[2026-03-04 17:31:54] [Auto] Oblio SUCCESS: Factura emisa cu succes! Link: https://www.oblio.eu/utils/show_file/?ic=1293017&id=220710146&it=5bcbdabcca8bb67538bdc12442950113&preload=1
+[2026-03-04 17:31:54] [Auto] Creare shipment Ecolet #150...
+[2026-03-04 17:31:54] [Ecolet] Comanda #150 | Tip: LOCKER | Serviciu: sameday_locker (contract: 4) | locker_details: SAMEDAY|Str. Huedin, Nr. 19|Str. Huedin, Nr. 19
+[2026-03-04 17:31:54] [Ecolet] ✅ AWB Draft creat! ID: 3788256 | Comanda #150
+[2026-03-04 17:31:54] [Auto] Ecolet SUCCESS: Draft creat cu succes! ID: 3788256 (serviciu: sameday_locker)
+[2026-03-04 17:31:54] [Auto] Automatizare completa #150.
+[2026-03-04 17:32:51] [INFO] Comanda #151 salvata | card | 115 RON | locker_details=N/A
+[2026-03-04 17:32:51] [Netopia REST] Initiere plata comanda #151...
+[2026-03-04 17:32:53] NETOPIA RAW RESPONSE: {"customerAction":{},"error":{"code":"101","message":"Redirect user to payment page"},"payment":{"amount":115,"binding":{"expireMonth":0,"expireYear":0},"currency":"RON","instrument":{"country":0},"ntpID":"2681085","operationDate":"2026-03-04T17:32:53","options":{"bonus":0,"installments":0},"paymentURL":"https://secure-sandbox.netopia-payments.com/ui/card?p=BvxqFd87-36Am7d-FavHt4e","status":1}}
+[2026-03-04 17:32:53] [Netopia REST] Success! URL: https://secure-sandbox.netopia-payments.com/ui/card?p=BvxqFd87-36Am7d-FavHt4e
+[2026-03-04 17:32:53] [INFO] [Netopia] paymentUrl obtinut #151
+[2026-03-04 17:33:15] [Auto] Verificare automatizari #151 (netopia_confirm)...
+[2026-03-04 17:33:15] [Auto] Master=ON | Oblio=true | Ecolet=true
+[2026-03-04 17:33:15] [Auto] Generare factura Oblio #151...
+[2026-03-04 17:33:16] [Auto] Oblio SUCCESS: Factura emisa cu succes! Link: https://www.oblio.eu/utils/show_file/?ic=1293017&id=220710329&it=e1a47deafa51b76a1b3d9478d82f1f00&preload=1
+[2026-03-04 17:33:16] [Auto] Creare shipment Ecolet #151...
+[2026-03-04 17:33:16] [Ecolet] Comanda #151 | Tip: CURIER | Serviciu: dpd_standard (contract: 4) | locker_details: NULL
+[2026-03-04 17:33:16] [Ecolet] ✅ AWB Draft creat! ID: 3788260 | Comanda #151
+[2026-03-04 17:33:16] [Auto] Ecolet SUCCESS: Draft creat cu succes! ID: 3788260 (serviciu: dpd_standard)
+[2026-03-04 17:33:16] [Auto] Automatizare completa #151.
+[2026-03-04 17:38:52] [INFO] Comanda #152 salvata | card | 115 RON | locker_details=N/A
+[2026-03-04 17:38:52] [Netopia REST] Initiere plata comanda #152...
+[2026-03-04 17:38:53] NETOPIA RAW RESPONSE: {"customerAction":{},"error":{"code":"101","message":"Redirect user to payment page"},"payment":{"amount":115,"binding":{"expireMonth":0,"expireYear":0},"currency":"RON","instrument":{"country":0},"ntpID":"2681086","operationDate":"2026-03-04T17:38:53","options":{"bonus":0,"installments":0},"paymentURL":"https://secure-sandbox.netopia-payments.com/ui/card?p=BvxqL1b9-36Am8b-FavHu20","status":1}}
+[2026-03-04 17:38:53] [Netopia REST] Success! URL: https://secure-sandbox.netopia-payments.com/ui/card?p=BvxqL1b9-36Am8b-FavHu20
+[2026-03-04 17:38:53] [INFO] [Netopia] paymentUrl obtinut #152
+[2026-03-04 17:39:16] [Auto] Verificare automatizari #152 (netopia_confirm)...
+[2026-03-04 17:39:16] [Auto] Master=ON | Oblio=true | Ecolet=true
+[2026-03-04 17:39:16] [Auto] Generare factura Oblio #152...
+[2026-03-04 17:39:17] [Auto] Oblio SUCCESS: Factura emisa cu succes! Link: https://www.oblio.eu/utils/show_file/?ic=1293017&id=220711529&it=87562bb4ff6797ed404794c194e7a809&preload=1
+[2026-03-04 17:39:17] [Auto] Creare shipment Ecolet #152...
+[2026-03-04 17:39:17] [Ecolet] Comanda #152 | Tip: CURIER | Serviciu: dpd_standard (contract: 4) | locker_details: NULL
+[2026-03-04 17:39:17] [Ecolet] ✅ AWB Draft creat! ID: 3788264 | Comanda #152
+[2026-03-04 17:39:17] [Auto] Ecolet SUCCESS: Draft creat cu succes! ID: 3788264 (serviciu: dpd_standard)
+[2026-03-04 17:39:17] [Auto] Automatizare completa #152.
+[2026-03-04 17:51:23] [INFO] Comanda #153 salvata | card | 19 RON | locker_details=N/A
+[2026-03-04 17:51:23] [Netopia REST] Initiere plata comanda #153...
+[2026-03-04 17:51:24] NETOPIA RAW RESPONSE: 
+[2026-03-04 17:51:24] [ERROR] Netopia Init esec #153: Raspuns invalid Netopia: 
+[2026-03-04 17:51:40] [INFO] Comanda #154 salvata | card | 19 RON | locker_details=N/A
+[2026-03-04 17:51:40] [Netopia REST] Initiere plata comanda #154...
+[2026-03-04 17:51:40] NETOPIA RAW RESPONSE: 
+[2026-03-04 17:51:40] [ERROR] Netopia Init esec #154: Raspuns invalid Netopia: 
+[2026-03-04 17:52:06] [INFO] Comanda #155 salvata | card | 19 RON | locker_details=N/A
+[2026-03-04 17:52:06] [Netopia REST] Initiere plata comanda #155...
+[2026-03-04 17:52:06] NETOPIA RAW RESPONSE: 
+[2026-03-04 17:52:06] [ERROR] Netopia Init esec #155: Raspuns invalid Netopia: 
